@@ -1,0 +1,41 @@
+{
+  "api": 2,
+  "name": "leecalcote",
+  "version": "1.0.0",
+  "title": "Velocity",
+  "sql": [
+    "v_tasks_v1",
+    "v_task_events_v1"
+  ],
+  "presence": {
+    "code": true
+  },
+  "cards": {
+    "velocity": {
+      "view": "chart",
+      "title": "Velocity by day and hour",
+      "width": "wide"
+    }
+  },
+  "header": [
+    {
+      "id": "chart",
+      "icon": "chart",
+      "label": "Show velocity by day and hour",
+      "emits": "velocity"
+    }
+  ],
+  "commands": [
+    {
+      "id": "chart",
+      "label": "Show velocity by day and hour",
+      "emits": "velocity",
+      "words": [
+        "velocity",
+        "merged",
+        "completed",
+        "rate"
+      ]
+    }
+  ]
+}
