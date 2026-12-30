@@ -2,7 +2,7 @@ import type { PanelReads, SqlAnswer } from "@infinitary/contracts";
 import { useEffect, useMemo, useState } from "react";
 
 /**
- * Velocity, read from the app's own record, counted over every device's work.
+ * Velocity, read from the app's own record.
  *
  * - A task completed is a work task that closed as done (merged, finished or
  *   any other done reason). Questions, decisions and operations are cards, not
@@ -88,7 +88,7 @@ const useMinute = () => {
 
 type Counted = { at: number; series: keyof Pair; n: number };
 
-/** What was finished on every device since `start`, already counted by the hour; null until the read lands. */
+/** What was finished since `start`, already counted by the hour; null until the read lands. */
 function countedByHour(byHour: SqlAnswer | null, start: number): Counted[] | null {
   const rows = rowsOf(byHour);
   if (!rows) return null;

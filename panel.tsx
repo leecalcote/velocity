@@ -6,9 +6,9 @@ import styles from "./velocity.css";
 
 /**
  * Velocity: work tasks completed and pull requests merged, as plain counts - one row for
- * each of the last six clock hours and one for each of the last seven days, newest first,
- * across every device. The current hour and today are still running, so their rows read
- * brighter. The chart button in the header puts up the longer by-day and by-hour card.
+ * each of the last six clock hours and one for each of the last seven days, newest first.
+ * The current hour and today are still running, so their rows read brighter. The chart
+ * button in the header puts up the longer by-day and by-hour card.
  */
 export default function Panel({ reads, rail }: PanelProps) {
   const velocity = useVelocity(reads);
